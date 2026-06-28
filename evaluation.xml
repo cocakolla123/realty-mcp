@@ -1,0 +1,26 @@
+<evaluation>
+  <qa_pair>
+    <question>Using the realty MCP server, how many ZIP codes does the housing dataset cover? Answer with the number only.</question>
+    <answer>62</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>A home in ZIP code 78660 last sold for $415,000 in June 2021. Using the deal-evaluation tools, what is its estimated current fair-market value in whole dollars? Answer with the number only (no commas or dollar sign).</question>
+    <answer>391893</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>That same home in ZIP 78660 (last sold for $415,000 in June 2021) is now listed for $525,000. Using the default threshold, what one-word verdict does the deal evaluator return: Undervalued, Fairly priced, or Overpriced?</question>
+    <answer>Overpriced</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Among the covered city-level markets, which city has the highest current ZHVI value? Answer with the city name and state as shown by the tool.</question>
+    <answer>Austin, TX</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Comparing ZIP codes 78660, 78641, and 78613 by year-over-year change, which ZIP code had the strongest (least negative) year-over-year performance? Answer with the 5-digit ZIP code only.</question>
+    <answer>78613</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>According to the market discovery tool, which county is ZIP code 78641 located in? Answer with the county name as shown.</question>
+    <answer>Williamson County</answer>
+  </qa_pair>
+</evaluation>
